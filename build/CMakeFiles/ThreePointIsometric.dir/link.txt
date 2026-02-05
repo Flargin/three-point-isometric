@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/ThreePointIsometric.dir/link.d CMakeFiles/ThreePointIsometric.dir/src/main.cpp.o -o ThreePointIsometric  /usr/lib/libraylib.so -L/usr/lib -lraylib

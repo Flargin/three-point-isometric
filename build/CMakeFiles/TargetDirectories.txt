@@ -1,0 +1,3 @@
+/home/flargin/Desktop/three-point-isometric/build/CMakeFiles/ThreePointIsometric.dir
+/home/flargin/Desktop/three-point-isometric/build/CMakeFiles/edit_cache.dir
+/home/flargin/Desktop/three-point-isometric/build/CMakeFiles/rebuild_cache.dir
